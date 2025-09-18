@@ -1,0 +1,214 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+
+}
+
+.first-page{
+    height: 90vh;
+    width: 100%;
+    background-image: url(./background\ picture.jpg);
+    background-size: cover;
+}
+
+.round{
+    width: 1700px;
+    height: 80px;
+    border-radius: 50px;
+    border: solid;
+    margin-left: 100px;
+    /* padding: 20px; */
+     display: flex;
+     justify-content: end;
+    align-items: center; 
+    background-color: wheat;
+    border: none;
+    /* padding-top: 40px; */
+    margin-top: 40px    ;
+
+}
+
+.right-round{
+    display: flex;
+    gap: 30px;
+    padding-right: 10px;
+
+}
+
+.contact{
+    align-items: center;
+}
+
+.write-up{
+    margin-left: 80px;
+    margin-top: 100px;
+    color: white;
+    font-weight: bold;
+}
+
+.Africa{
+    font-size: 20px;
+}
+
+.heart{
+    font-size: 50px;
+}
+
+.from{
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.down-contact{
+    width: 150px;
+    height: 50px;
+    border-radius: 25px;
+    border: none;
+    background-color: goldenrod;
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+    font-weight: 100;
+    margin-top: 10px;
+
+}
+
+.second-page{
+    width: 100%;
+    height: 85vh;
+    background-color: wheat;
+}
+
+.image{
+    padding-top: 60px;
+    padding-left: 120px;
+}
+
+.text{
+    color: black;
+    padding-left: 1000px;
+    margin-top: -400px;
+}
+
+.about-us{
+    font-size: 30px;
+    font-weight: bold;
+    color: brown;
+}
+.heartAfri{
+    font-size: 30px;
+}
+
+.afrista{
+    font-size: 19px;
+}
+
+.third-page{
+    height: 70vh;
+    width: 100%;
+    background-image:url(./background\ picture\ for\ third-page.jpg);
+    background-size: cover;
+    display: flex;
+}
+
+.tour{
+    font-size: 40px;
+    color: white;
+    padding-left: 800px;
+    padding-top: 160px;
+    display: flex;
+    /* display: grid; */
+    /* grid-template-columns: 1fr 1fr 1fr 1fr; */
+}
+
+.four-cards{
+    display: flex;
+    margin-left: -750px;
+    gap: 30px;
+    color: white;
+    
+}
+.four{
+    height: 200px;
+    width: 300px;
+    border-radius: 30px;
+    background-color: black;
+    border: none;
+    margin-top: 240px;
+    
+}
+
+.inner{
+    height: 150px;
+    width: 290px;
+    background-color: brown;
+    border-radius: 30px;
+    margin-top: 5px;
+    margin-left: 5px;
+}
+
+.inner-four1 span{
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+.safaris{
+    padding-left: 10px;
+}
+
+.fourth-page{
+    height: 95vh;
+    width: 100%;
+    display: flex;
+    background-color: bisque;
+}
+
+.popular{
+    color: brown;
+    font-size: 40px;
+    padding-left: 810px;
+    margin-top: 90px;
+}
+
+.wonders{
+    display: flex;
+    gap: 20px;
+    margin-left: -520px;
+    margin-top: 170px;
+
+}
+.wonder{
+    height: 25px;
+    width: 150px;
+    border: 2px solid brown;
+    border-radius: 20px;
+    justify-content: center;
+    display: flex;
+    text-align: center;
+    padding-top: 10px;
+
+}
+
+.wonders1{
+    background-color: brown;
+    color: white;
+}
+
+.countries{
+    display: flex;
+    margin-left: -1100px;
+    margin-top: 280px;
+    gap: 30px;
+}
+
+.country{
+    height: 400px;
+    width: 350px;
+    border: solid;
+    border-radius: 35px;
+    
+}
+

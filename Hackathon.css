@@ -1,0 +1,344 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    /* opacity: 0.5; */
+}
+
+
+
+.whole-body {
+    width: 100vw;
+    height: 100vh;
+    background-image: url(./imagehackathon/WhatsApp\ Image\ 2025-09-18\ at\ 11.34.05_3cf89efc.jpg);
+    background-size: cover;
+    background-position: center;
+    opacity: 5;
+}
+
+.upper-round {
+    width: 90vw;
+    height: 8vh;
+    /* border: 2px solid black; */
+    border-radius: 50px;
+    /* align-self: center; */
+    place-self: center;
+    display: flex;
+    justify-content: space-between;
+    /* padding-top: 20px; */
+    /* margin-top: 50px; */
+    background-color: #755230;
+    padding-left: 10px;
+
+}
+
+
+
+.contact {
+    width: 100px;
+    height: 40px;
+    border-radius: 50px;
+    padding-right: 20px;
+    margin-left: -20px;
+    background-color: #9C652F;
+    display: flex;
+    align-items: center;
+    /* place-items: center; */
+    margin-right: 20px;
+    color: white;
+    padding-left: 20px;
+    justify-content: center;
+    
+    
+}
+
+.image {
+   background-image: url(./imagehackathon/WhatsApp_Image_2025-09-18_at_11.52.23_d6ab7e53-removebg-preview.png);
+   background-size: cover;
+   background-position: center;
+   width: 60px;
+   height: 40px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    place-items: center;
+    place-self: center;
+
+}
+
+.left {
+    display: flex;
+    place-items: center;
+}
+
+.logo span {
+    font-size: 20px;
+    color: white;
+}
+
+.right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.right-text span {
+    font-size: 20px;
+    gap: 10px;
+    display: flex;
+    color: white;
+}
+
+.right-text {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    place-items: center;
+    gap: 50px;
+}
+
+.down-text {
+    margin-top: 330px;
+    margin-left: 150px;
+}
+
+
+.discover {
+    font-size: 25px;
+    color: white;
+}
+
+.heart {
+    font-size: 50px;
+    color: white;
+    
+}
+
+.golden {
+    color: white;
+    font-size: 20px;
+}
+
+.second-page {
+    display: flex;
+    background-color: #E4D1C0;
+    width: 100vw;
+    height: 100vh
+    
+}
+
+.left-second {
+     width: 50%;
+    height: 50%;
+}
+
+
+.left-second {
+    width: 800px;
+    height: 900px;
+    background-image: url(./imagehackathon/WhatsApp\ Image\ 2025-09-18\ at\ 11.34.08_5193cee4.jpg);
+    background-size: cover;
+    background-position: center;
+    /* background-blend-mode: color; */
+    background-color: #E4D1C0;
+    margin-top: 50px;
+    
+}
+
+.laugh {
+    
+    height: 300px;
+    width: 500px;
+}
+
+.about-us {
+    margin-top: 300px;
+    margin-left: 300px;
+}
+
+.right-second {
+    width: 50%;
+    height: 50%;
+}
+
+.about {
+    font-size: 50px;
+    color: #A76C34;
+}
+
+.vista {
+    color: #A76C34;
+}
+
+.explore {
+    font-size: 30px;
+    line-height: 3;
+
+}
+
+.At {
+    font-size: 20px;
+}
+
+
+.third-page {
+    width: 100vw;
+    height: 100vh;
+    background-image: url(./imagehackathon/WhatsApp\ Image\ 2025-09-18\ at\ 11.34.03_69ce5231.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.tour {
+    font-size: 50px;
+    text-align: center;
+    color: #F6F0EB;
+    padding-top: 300px;
+    /* margin-top: 100px; */
+    /* margin: 300px 0 0 0; */
+    /* display: flex; */
+    /* justify-content: center; */
+}
+
+.stacks {
+    display: flex;
+    gap: 40px;
+    /* margin-left: 50px; */
+    align-items: center;
+    /* align-items: center; */
+    justify-content: center;
+    margin-top: 40px;
+}
+
+
+.card {
+    width: 300px;
+    height: 200px;
+    border-radius: 10px;
+    background-color: #4A3211;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+
+}
+
+.icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: A76C34;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mid {
+    font-size: 30px;
+    line-height: 2;
+}
+
+
+.fourth-page {
+    width: 100vw;
+    height: 200vh;
+    background-color: E4D1C0;
+}
+
+.popular {
+    font-size: 50px;
+    color: #A76C34;
+    display: flex;
+    justify-content: center;
+    /* margin-top: 100px; */
+    padding-top: 100px;
+}
+
+.rolls {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    justify-content: center;
+}
+
+
+.border {
+    width: 200px;
+    height: 40px;
+    border-radius: 50px;
+    border: 2px solid #A76C34;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.roll1 {
+    background-color: #A76C34;
+    color: white;
+    font-size: 18px;
+
+}
+
+.roll2 {
+    color: #A76C34;
+    font-size: 18px;
+}
+
+.roll3 {
+    
+    color: #A76C34;
+    font-size: 18px;
+}
+
+.roll4 {
+    color: #A76C34;
+
+}
+
+.countries {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.long {
+    width: 400px;
+    height: 300px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    /* border: 2px solid black; */
+    background-size: cover;
+    background-position: center;
+}
+
+.short {
+    width: 400px;
+    height: 150px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border: none;
+    background-color: white;
+}
+
+
+.upper1 {
+    background-image: url(./imagehackathon/WhatsApp\ Image\ 2025-09-18\ at\ 11.46.11_13ca0e16.jpg);
+}
+
+.upper2 {
+    background-image: url(./imagehackathon/WhatsApp\ Image\ 2025-09-18\ at\ 11.52.20_9cc6d140.jpg);
+}
+
+.upper3 {
+    background-image: url(./imagehackathon/WhatsApp\ Image\ 2025-09-18\ at\ 11.46.20_223d3f87.jpg);
+}
+
+.upper4 {
+    background-image: url(./imagehackathon/WhatsApp\ Image\ 2025-09-18\ at\ 11.52.21_cd9a8f2a.jpg);
+}
